@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Belajar Microsoft Office secara online melalui kelas Word, Excel, dan PowerPoint.">
+    <title>OfficeClass — Belajar Microsoft Office</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a class="logo" href="index.html">Office<span>Class.</span></a>
+            <nav aria-label="Navigasi utama">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="#kelas">Kelas</a></li>
+                    <li><a href="pemesanan.html">Pendaftaran <span class="cart-pill" id="cart-count">0</span></a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                </ul>
+            </nav>
+            <a class="nav-cta" href="#kelas">Mulai Belajar <span>↗</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-copy">
+                <span class="eyebrow"><span class="eyebrow-dot"></span> PLATFORM BELAJAR DIGITAL</span>
+                <h1>Tingkatkan skill,<br><span>perluas peluang.</span></h1>
+                <p>Belajar Microsoft Office dari dasar sampai mahir. Materi praktis, mudah dipahami, dan bisa dipelajari kapan saja.</p>
+                <div class="hero-actions">
+                    <a class="btn-primary" href="#kelas">Jelajahi Kelas <span>→</span></a>
+                    <a class="text-link" href="tentang.html">Kenali OfficeClass</a>
+                </div>
+                <div class="hero-note"><span class="note-icon">✓</span> Cocok untuk pelajar, mahasiswa, dan pemula</div>
+            </div>
+            <div class="hero-visual">
+                <img src="assets/images/hero-belajar.jpg" alt="Mahasiswa sedang belajar menggunakan laptop dan mencatat">
+                <div class="floating-card"><span class="floating-icon">✦</span><div><strong>Belajar lebih terarah</strong><small>Mulai dari kemampuan dasar</small></div></div>
+                <div class="visual-caption">PRAKTIK LANGSUNG · BELAJAR FLEKSIBEL</div>
+            </div>
+        </section>
+
+        <section class="benefit-strip">
+            <div class="container benefit-grid">
+                <div><span class="benefit-icon">⌘</span><p><strong>Materi terstruktur</strong><small>Belajar langkah demi langkah</small></p></div>
+                <div><span class="benefit-icon">◷</span><p><strong>Waktu fleksibel</strong><small>Atur waktu belajarmu sendiri</small></p></div>
+                <div><span class="benefit-icon">▣</span><p><strong>Berbasis praktik</strong><small>Latihan langsung di Office</small></p></div>
+            </div>
+        </section>
+
+        <section class="container courses-section" id="kelas">
+            <div class="section-heading">
+                <div><span class="eyebrow">PILIH KELASMU</span><h2>Mulai dari skill yang kamu butuhkan.</h2><p>Kuasai aplikasi Microsoft Office yang sering digunakan dalam tugas dan pekerjaan.</p></div>
+                <div class="course-search"><input type="search" id="search-input" placeholder="Cari kelas..." aria-label="Cari kelas"><select id="category-filter" aria-label="Filter kategori"><option value="all">Semua kelas</option><option value="word">Word</option><option value="excel">Excel</option><option value="powerpoint">PowerPoint</option></select></div>
+            </div>
+            <section id="product-list" class="product-grid" aria-label="Daftar kelas online"></section>
+        </section>
+
+        <section class="cta-band container">
+            <div><span class="eyebrow eyebrow-light">LANGKAH KECIL, KEMAMPUAN BARU</span><h2>Siap jadi lebih produktif?</h2><p>Pilih kelas pertamamu dan mulai tingkatkan kemampuan digital hari ini.</p></div>
+            <a class="btn-light" href="#kelas">Lihat Semua Kelas <span>→</span></a>
+        </section>
+    </main>
+
+    <footer class="footer"><div class="container footer-inner"><a class="logo" href="index.html">Office<span>Class.</span></a><p>Belajar lebih mudah, berkarya lebih percaya diri.</p><small>© 2026 OfficeClass. Proyek UTS Pemrograman Web.</small></div></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Kelas — OfficeClass</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar"><div class="container nav-content"><a class="logo" href="index.html">Office<span>Class.</span></a><nav><ul class="nav-links"><li><a href="index.html">Beranda</a></li><li><a href="index.html#kelas">Kelas</a></li><li><a href="pemesanan.html" class="active">Pendaftaran <span class="cart-pill" id="cart-count">0</span></a></li><li><a href="tentang.html">Tentang</a></li></ul></nav><a class="nav-cta" href="index.html#kelas">Tambah Kelas <span>↗</span></a></div></header>
+<main class="container page-main">
+    <div class="page-title"><span class="eyebrow">PENDAFTARAN</span><h1>Amankan kelas pilihanmu.</h1><p>Periksa kelas yang dipilih, lalu lengkapi data pendaftaran.</p></div>
+    <div class="checkout-layout">
+        <section class="cart-section"><div class="panel-heading"><div><span class="eyebrow">RINGKASAN</span><h2>Kelas pilihan</h2></div><span class="step-label">01 / 02</span></div><div id="cart-items-container"><p class="empty-cart">Belum ada kelas yang dipilih. Silakan pilih kelas dari halaman Beranda.</p></div><div class="cart-summary"><p>Subtotal <span id="cart-subtotal">Rp0</span></p><p>Diskon pendaftaran <span id="cart-discount">Rp0</span></p><h3>Total <span id="cart-total">Rp0</span></h3></div><a class="back-link" href="index.html#kelas">← Tambah kelas lainnya</a></section>
+        <section class="form-section"><div class="panel-heading"><div><span class="eyebrow">DATA PESERTA</span><h2>Lengkapi datamu</h2></div><span class="step-label">02 / 02</span></div>
+            <form id="checkout-form" novalidate>
+                <div class="form-group"><label for="customer-name">Nama lengkap *</label><input type="text" id="customer-name" name="customerName" placeholder="Nama sesuai identitas" required><small class="error-msg" id="error-name"></small></div>
+                <div class="form-group"><label for="customer-email">Email aktif *</label><input type="email" id="customer-email" name="customerEmail" placeholder="nama@email.com" required><small class="error-msg" id="error-email"></small></div>
+                <div class="form-group"><label for="customer-phone">Nomor WhatsApp *</label><input type="tel" id="customer-phone" name="customerPhone" placeholder="08xxxxxxxxxx" required><small class="error-msg" id="error-phone"></small></div>
+                <div class="form-group"><label for="customer-address">Catatan (opsional)</label><textarea id="customer-address" name="customerAddress" rows="3" placeholder="Ceritakan tujuan belajar atau pertanyaanmu"></textarea><small class="error-msg" id="error-address"></small></div>
+                <button type="submit" class="btn-primary btn-block">Kirim Pendaftaran <span>→</span></button><p class="form-hint">* Data digunakan untuk simulasi pendaftaran kelas pada proyek ini.</p>
+            </form>
+        </section>
+    </div>
+</main>
+<footer class="footer"><div class="container footer-inner"><a class="logo" href="index.html">Office<span>Class.</span></a><p>Belajar lebih mudah, berkarya lebih percaya diri.</p><small>© 2026 OfficeClass. Proyek UTS Pemrograman Web.</small></div></footer>
+<script src="js/script.js"></script>
+</body></html>
