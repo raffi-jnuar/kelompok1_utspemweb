@@ -1,20 +1,98 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tentang OfficeClass</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <style>
+        .creator-card { grid-template-columns: 1fr; gap: 22px; }
+        .creator-intro { max-width: 700px; }
+        .developer-heading { margin: 4px 0 13px; color: var(--navy); font: 800 19px 'Manrope', sans-serif; }
+        .developer-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+        .developer-item { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 15px 17px; border: 1px solid var(--line); border-radius: 10px; background: #fbfcff; }
+        .developer-item strong { display: block; color: var(--navy); font-size: 13px; }
+        .developer-item span { display: block; margin-top: 3px; color: var(--muted); font-size: 11px; }
+        .developer-number { flex: 0 0 auto; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--soft); color: var(--primary); font: 800 12px 'Manrope', sans-serif; }
+        .contact-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; padding-top: 17px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+        .contact-line a { color: var(--primary); font-weight: 700; text-decoration: none; }
+        .contact-line a:hover { text-decoration: underline; }
+        @media (max-width: 600px) { .developer-list { grid-template-columns: 1fr; } .developer-item { padding: 13px 14px; } }
+    </style>
 </head>
 <body>
-<header class="navbar"><div class="container nav-content"><a class="logo" href="index.html">Office<span>Class.</span></a><nav><ul class="nav-links"><li><a href="index.html">Beranda</a></li><li><a href="index.html#kelas">Kelas</a></li><li><a href="pemesanan.html">Pendaftaran <span class="cart-pill" id="cart-count">0</span></a></li><li><a href="tentang.html" class="active">Tentang</a></li></ul></nav><a class="nav-cta" href="index.html#kelas">Mulai Belajar <span>↗</span></a></div></header>
+<header class="navbar">
+    <div class="container nav-content">
+        <a class="logo" href="index.html">Office<span>Class.</span></a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#kelas">Kelas</a></li>
+                <li><a href="pemesanan.html">Pendaftaran <span class="cart-pill" id="cart-count">0</span></a></li>
+                <li><a href="tentang.html" class="active">Tentang</a></li>
+            </ul>
+        </nav>
+        <a class="nav-cta" href="index.html#kelas">Mulai Belajar <span>↗</span></a>
+    </div>
+</header>
+
 <main class="container page-main">
-    <section class="about-hero"><div><span class="eyebrow">TENTANG KAMI</span><h1>Belajar teknologi,<br><span>mulai dari hal sederhana.</span></h1><p>OfficeClass adalah konsep platform pembelajaran online yang membantu pelajar, mahasiswa, dan pemula memahami Microsoft Office melalui kelas yang praktis dan mudah diikuti.</p></div><img src="assets/images/hero-belajar.jpg" alt="Suasana belajar menggunakan laptop"></section>
-    <section class="about-card"><span class="eyebrow">TUJUAN KAMI</span><h2>Membuat keterampilan digital lebih mudah dipelajari.</h2><p>Kami percaya setiap orang dapat mengembangkan kemampuan menggunakan Microsoft Word, Excel, dan PowerPoint. Karena itu, OfficeClass menyusun pilihan kelas berdasarkan kebutuhan sehari-hari, mulai dari mengolah dokumen, data, hingga membuat presentasi.</p></section>
-    <section class="about-values"><article><span>01</span><h3>Mudah dipahami</h3><p>Materi disusun dengan bahasa sederhana agar ramah bagi pemula.</p></article><article><span>02</span><h3>Fokus pada praktik</h3><p>Peserta diarahkan untuk mencoba fitur Office secara langsung.</p></article><article><span>03</span><h3>Fleksibel</h3><p>Belajar dapat disesuaikan dengan waktu dan kebutuhan masing-masing.</p></article></section>
-    <section class="creator-card"><div><span class="eyebrow">PENGEMBANG</span><h2>Proyek pembelajaran web</h2><p>Website ini dikembangkan sebagai proyek Ujian Tengah Semester mata kuliah Pemrograman Web.</p></div><div class="creator-details"><p><span>Nama</span><strong>Raffi Januar</strong></p><p><span>NIM</span><strong>256270050</strong></p><p><span>Kontak</span><strong>Silakan tambahkan email/WhatsApp aktif</strong></p></div></section>
+    <section class="about-hero">
+        <div>
+            <span class="eyebrow">TENTANG KAMI</span>
+            <h1>Belajar teknologi,<br><span>mulai dari hal sederhana.</span></h1>
+            <p>OfficeClass adalah konsep platform pembelajaran online yang membantu pelajar, mahasiswa, dan pemula memahami Microsoft Office melalui kelas yang praktis dan mudah diikuti.</p>
+        </div>
+        <img src="assets/images/hero-belajar.jpg" alt="Suasana belajar menggunakan laptop">
+    </section>
+
+    <section class="about-card">
+        <span class="eyebrow">TUJUAN KAMI</span>
+        <h2>Membuat keterampilan digital lebih mudah dipelajari.</h2>
+        <p>Kami percaya setiap orang dapat mengembangkan kemampuan menggunakan Microsoft Word, Excel, dan PowerPoint. Karena itu, OfficeClass menyusun pilihan kelas berdasarkan kebutuhan sehari-hari, mulai dari mengolah dokumen, data, hingga membuat presentasi.</p>
+    </section>
+
+    <section class="about-values">
+        <article><span>01</span><h3>Mudah dipahami</h3><p>Materi disusun dengan bahasa sederhana agar ramah bagi pemula.</p></article>
+        <article><span>02</span><h3>Fokus pada praktik</h3><p>Peserta diarahkan untuk mencoba fitur Office secara langsung.</p></article>
+        <article><span>03</span><h3>Fleksibel</h3><p>Belajar dapat disesuaikan dengan waktu dan kebutuhan masing-masing.</p></article>
+    </section>
+
+    <section class="creator-card">
+        <div class="creator-intro">
+            <span class="eyebrow">PENGEMBANG</span>
+            <h2>Tim Pengembang OfficeClass</h2>
+            <p>Website ini dikembangkan bersama sebagai proyek Ujian Tengah Semester mata kuliah Pemrograman Web.</p>
+        </div>
+
+        <div>
+            <h3 class="developer-heading">Anggota Tim</h3>
+            <div class="developer-list">
+                <article class="developer-item"><div><strong>Raffi Januar</strong><span>NIM: 256270050</span></div><span class="developer-number">01</span></article>
+                <article class="developer-item"><div><strong>Nurul Mujizah</strong><span>NIM: 256270042</span></div><span class="developer-number">02</span></article>
+                <article class="developer-item"><div><strong>Khairunnas</strong><span>NIM: 256270051</span></div><span class="developer-number">03</span></article>
+                <article class="developer-item"><div><strong>Nur Faidah</strong><span>NIM: 256270052</span></div><span class="developer-number">04</span></article>
+                <article class="developer-item"><div><strong>Ahmad Algifari</strong><span>NIM: 256270059</span></div><span class="developer-number">05</span></article>
+                <article class="developer-item"><div><strong>Mohamad Ariansa Putra</strong><span>NIM: 256270060</span></div><span class="developer-number">06</span></article>
+            </div>
+            <div class="contact-line">
+                <strong>Kontak:</strong>
+                <a href="mailto:januarraffi3@gmail.com">januarraffi3@gmail.com</a>
+            </div>
+        </div>
+    </section>
 </main>
-<footer class="footer"><div class="container footer-inner"><a class="logo" href="index.html">Office<span>Class.</span></a><p>Belajar lebih mudah, berkarya lebih percaya diri.</p><small>© 2026 OfficeClass. Proyek UTS Pemrograman Web.</small></div></footer>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <a class="logo" href="index.html">Office<span>Class.</span></a>
+        <p>Belajar lebih mudah, berkarya lebih percaya diri.</p>
+        <small>© 2026 OfficeClass. Proyek UTS Pemrograman Web.</small>
+    </div>
+</footer>
 <script src="js/script.js"></script>
-</body></html>
+</body>
+</html>
